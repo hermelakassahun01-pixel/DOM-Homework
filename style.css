@@ -1,0 +1,8 @@
+.done {
+    text-decoration: line-through;
+    color: black;
+    opacity: 0.6;
+}
+#number{
+    color: black;
+}

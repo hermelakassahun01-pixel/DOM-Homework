@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ishub Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <img id="main-image" src = "images/alvan-nee-T-0EW-SEbsE-unsplash.jpg" alt="main image"width="500"
+     height="350">
+    <img id="image-2" src="images/erda-estremera-eMX1aIAp9Nw-unsplash.jpg"  onclick="changeImages('images/erda-estremera-eMX1aIAp9Nw-unsplash.jpg')" alt="image-2" width="500" height="350">
+    <img id="image-3" src="images/pexels-724211268-33585484.jpg"  onclick="changeImages('images/pexels-724211268-33585484.jpg')" alt="image-3"width="500"
+     height="350">
+     <p id="message">hello</p>
+     <ul>
+        <li>
+            <span class="task-text" onclick="toggleDone(this)">do assignment </span>
+            <button class="delete-btn" onclick="deleteTask(this)">delete</button>
+        </li>
+        <li>
+            <span class="task-text" onclick="toggleDone(this)">wash clothes</span>
+            <button class="delete-btn" onclick="deleteTask(this)">delete</button>
+        </li>
+        <li>
+            <span class="task-text" onclick="toggleDone(this)">clean the house</span>
+            <button class="delete-btn" onclick="deleteTask(this)">delete</button>
+        </li>
+        
+     </ul>
+     <ul class="items">
+    <li>orange</li>
+    <li>apple</li>
+    <li>mango</li>
+        
+    </ul>
+     <h2 id="number">0</h2>
+     <button id="change-text">change text </button>
+     <button id= "change-color">change color</button>
+     <button id="minus-btn">minus</button>
+     <button id="plus-btn">plus</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
